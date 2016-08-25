@@ -2,12 +2,15 @@ This simple script speeds up the testing cycle for .zip add-ons in Blender drama
 
 Suppose you have the following structure for your add-on
 
-Inside this folder:
-"/Users/FakeUserName/Documents/MyAddon/"
+Inside this folder...
+
+`/Users/FakeUserName/Documents/MyAddon/`
 
 You have this: 
-__init__.py - imports main_worker.py, sets up Blender info, UI
-main_worker.py - does most of the add-ons utility
+
+`__init__.py - imports main_worker.py, sets up Blender info, UI`
+
+`main_worker.py - does most of the add-ons utility`
 
 Step 1: 
 
