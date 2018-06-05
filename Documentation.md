@@ -1,3 +1,9 @@
+# Important
+
+This project has been [moved to GitLab](https://gitlab.com/integrity-sg/zip_addon_reloader) due to the acquisition of GitHub by Microsoft and the superior platform GitLab offers.
+
+---
+
 This simple script speeds up the testing cycle for .zip add-ons in Blender dramatically. It is very simple and once setup properly is a huge time saver!
 
 Suppose you have the following structure for your add-on
